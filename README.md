@@ -67,6 +67,7 @@
 * https://github.com/GoogleChromeLabs/bubblewrap
 * https://maskable.app
 * https://maskable.app/editor
+* https://kit.chcbz.net/tools/web-manifest-icon-png-sizes-check/
 * https://play.google.com/store/apps/details?id=dev.conn.assetlinkstool
 * https://github.com/web-push-libs/
 
