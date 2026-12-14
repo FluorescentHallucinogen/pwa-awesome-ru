@@ -12,6 +12,7 @@
 * https://www.pwastats.com
 * https://web.dev/tags/case-study/
 * https://pwa-book.awwwards.com
+* [Puzzle Fern](https://puzzlefern.com/) - 26 бесплатных офлайн-логических, числовых и географических PWA-головоломок в браузере без рекламы с клиентскими решателями.
 
 ## Web API и тесты поддержки Web API в браузерах
 
